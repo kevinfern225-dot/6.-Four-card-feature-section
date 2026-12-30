@@ -1,0 +1,107 @@
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+* {
+    margin: 0;
+}
+
+:root {
+    --color-border-supervisor: hsl(180, 62%, 55%);
+    --color-border-teambuilder: hsl(0, 78%, 62%);
+    --color-border-karma: hsl(34, 97%, 64%);
+    --color-border-calculator: hsl(212, 86%, 64%);
+    --color-text: hsl(212, 6%, 44%);
+    --color-headings: hsl(234, 12%, 34%);
+    --color-background: hsl(0, 0%, 100%);
+    --color-shadow: hsl(213 47% 67% / 0.35);
+}
+
+body {
+    line-height: 1.5;
+    font-size: 15px; /**/
+    font-family: 'Poppins', sans-serif;
+    font-weight: 400;
+    display: grid;
+    place-items: center;
+    min-height: 100vh;
+    padding-inline: 33px; /**/
+    padding-block: 50px 12px; /**/
+    background: var(--color-background);
+    color: var(--color-text);
+}
+
+h1, h2 {
+    color: var(--color-headings);
+}
+
+h1 {
+    font-size: 24px; /**/
+    margin-block-end: 16px; /**/
+    font-weight: 200;
+}
+
+span, h2 {
+    font-weight: 600;
+}
+
+header p, header h1 {
+    text-align: center;
+}
+
+header p {
+    margin-block-end: 60px; /**/
+}
+
+h2 {
+    font-size: 21px; /**/
+    margin-block-end: 5px; /**/
+}
+
+.card-container article {
+    display: flex;
+    flex-direction: column;
+    border-radius: 8px;
+    padding-inline: 33px 45px; /**/
+    padding-block: 27px 40px; /**/
+    margin-block-end: 35px; /**/
+    box-shadow: 0px 15px 30px -10px var(--color-shadow);
+    position: relative;
+    overflow: hidden;
+    max-width: 368px;
+    margin-inline: auto;
+}
+
+article p {
+    margin-block-end: 35px;/**/
+    font-size: 13px; /**/
+}
+
+.card-container article::before {
+    content: "";
+    position: absolute;
+    inset-block-start: 0;
+    inset-inline: 0;
+    height: 4px;
+}
+
+.supervisor::before {
+    background-color: var(--color-border-supervisor);
+}
+
+.team-builder::before {
+    background-color: var(--color-border-teambuilder);
+}
+
+.karma::before {
+    background-color: var(--color-border-karma);
+}
+
+.calculator::before {
+    background-color: var(--color-border-calculator);
+}
+
+.card-container article img {
+    align-self: flex-end;
+    margin-inline-end: -13px; /**/
+}
